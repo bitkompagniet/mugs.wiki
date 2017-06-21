@@ -31,7 +31,7 @@ None.
 
 Successful creation of user.
 
-Response format:
+Result format:
 
 ```javascript
 {
