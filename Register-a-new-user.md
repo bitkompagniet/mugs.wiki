@@ -158,4 +158,4 @@ axios
 
 **21-06-2017 (parkov@bitkompagniet.dk)**
 
-Please note that an unconfirmed user can still login. We want to make this configurable.
+Please note that an unconfirmed user can still login. We want to make this configurable. [#72](https://github.com/bitkompagniet/mugs/issues/72)
