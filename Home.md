@@ -1,3 +1,3 @@
 ## Endpoints
 
-- [[Register a new user (POST /register)]]
+- [[Register a new user]]
