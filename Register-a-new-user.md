@@ -1,5 +1,3 @@
-# Register new user 
-
 Used for anonymous registration of a new user with default role assignment. If SMTP is configured, it will send a confirmation e-mail to the new user. Upon clicking the registration link, the users `confirmed` date will be set. When not confirmed, it will be `null`.
 
 ### URL
