@@ -132,19 +132,27 @@ Example:
 
 #### curl
 
-    curl -X GET https://api.service.com/register
-
+```sh
+curl -X POST \
+  http://localhost:3000/register \
+  -H 'cache-control: no-cache' \
+  -H 'content-type: application/json' \
+  -d '{
+  "email": "name@domain.com",
+  "password": "password"
+}'
+```
 #### javascript
 
 ```js
 axios
-    .get(`https://api.service.com/users/96463`)
-    .then(result => {
-        if (result.success) {
-            const mail = result.data.email;
+    .post(`https://api.service.com/users/`, { email: "name@domain.com", password: "password" })
+    .then(response => {
+        if (response.success) {
+            const username = response.result.username;
         }
     });
-``` 
+```
 
 ### Notes
 
